@@ -13,12 +13,13 @@
 # testing
 /coverage
 
-# next.js
+# next.js (generated)
 /.next/
 /out/
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
@@ -36,8 +37,12 @@ yarn-error.log*
 # vercel
 .vercel
 
-# typescript
+# typescript (generated)
 *.tsbuildinfo
 next-env.d.ts
 
-/lib/generated/prisma
+# prisma (generated client — default output is inside node_modules)
+/lib/generated/
+
+# project docs (local / generated planning)
+/docs/

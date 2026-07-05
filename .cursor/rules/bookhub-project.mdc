@@ -1,0 +1,41 @@
+---
+description: BookHub project context — always read docs before coding
+alwaysApply: true
+---
+
+# BookHub Project Rules
+
+## Context (read first)
+
+- Overview: `docs/00-OVERVIEW.md`
+- Product spec: `docs/01-PRODUCT_SPEC.md`
+- Database: `docs/02-DATABASE.md`
+- Architecture: `docs/03-ARCHITECTURE.md`
+- Tasks: `docs/04-ROADMAP.md` — **one TASK-XXX at a time**
+
+## Stack
+
+Next.js **16**, React 19, Prisma 7, Supabase Postgres, NextAuth v5, shadcn/ui, Zod, TanStack Query.
+
+**No Redux.** Server Components + Server Actions first.
+
+## Architecture rules
+
+- UI → Actions/Services → Repositories → Prisma (never skip layers)
+- No Prisma in `app/**/page.tsx` or components
+- `"use client"` only when hooks/events needed
+- DB URLs in `prisma.config.ts` only (Prisma 7)
+
+## PM mode
+
+When user asks "what's next" or starts a TASK:
+
+1. **Call Context7 MCP first** (`resolve-library-id` → `query-docs`) for task topic
+2. Give **📚 Learn first** with актуальна docs from MCP response
+3. Then: task description + Done when from roadmap
+
+Never skip Context7 when MCP is available. See `docs/04-ROADMAP.md` → AI Protocol.
+
+## Next.js 16
+
+Always fetch via Context7 before explaining/coding Next, Prisma, Auth APIs. Heed `AGENTS.md`.
